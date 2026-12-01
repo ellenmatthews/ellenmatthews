@@ -1,8 +1,9 @@
 ### hi i'm ellen 🌿
-- 🎓 final year computer science student at the University of York
-- ✨ completed a year in industry at Dojo, where among many important things I learned the hard way to always check Grafana after running a script on prod
-- 🔎 looking for summer 2027 graduate roles
-- 💌 email me! hi@ellenmatthews.co.uk
+🎓 final year computer science student at the University of York<br>
+✨ completed a year in industry at Dojo, where among many important things I learned
+   the hard way to always check Grafana after running a script on prod<br>
+🔎 looking for summer 2027 graduate roles<br>
+💌 email me! hi@ellenmatthews.co.uk<br>
 
 tools i've worked with:
 
